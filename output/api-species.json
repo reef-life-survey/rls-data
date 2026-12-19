@@ -40160,7 +40160,9 @@
     "White-nosed pigfish",
     "https://reeflifesurvey.com/species/perryena-leucometopon/",
     0,
-    []
+    [
+      "https://images.reeflife.org/1/species_93_6b2471972ac04.w1000.h666.jpg"
+    ]
   ],
   "Persephona punctata": [
     "Persephona punctata",
@@ -41098,6 +41100,8 @@
     "https://reeflifesurvey.com/species/pictilabrus-brauni/",
     0,
     [
+      "https://images.reeflife.org/1/species_24_6b2470d0a4dbe.w1000.h666.jpg",
+      "https://images.reeflife.org/1/species_05_6b247122d988d.w1000.h666.jpg",
       "https://images.reeflife.org/1/species_50_66737ea77dea3.w1000.h666.jpg"
     ]
   ],
